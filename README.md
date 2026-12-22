@@ -37,7 +37,7 @@ python generate_sample_data.py
 python segmentation.py
 
 # Run with custom input or headless (no pop-up windows)
-python segmentation.py --input OnlineRetail.xlsx --no-show
+python segmentation.py --input online_retail_demo.xlsx --no-show
 ```
 
 ---
@@ -102,7 +102,10 @@ CustomerIQ provides two distinct modes accessible via the top-bar switch:
 
 CustomerIQ includes a comprehensive test suite covering the machine learning pipeline, data cleaning, RFM math, cluster naming, API endpoints, upload validation, and exports.
 
+The test runner is in the dev requirements, so install those first:
+
 ```bash
+pip install -r requirements-dev.txt
 python -m pytest tests/
 ```
 
@@ -118,6 +121,8 @@ customer_segmentation_project/
 ├── generate_sample_data.py     # Generates realistic synthetic retail data
 ├── run.py                      # Web application launcher
 ├── requirements.txt            # Python dependencies (Flask, scikit-learn, pandas, etc.)
+├── requirements-dev.txt        # requirements.txt plus pytest, for running the tests
+├── online_retail_demo*.csv/.xlsx # Small demo datasets for a first run (see README.txt)
 ├── static/
 │   ├── css/styles.css          # Design system, CSS variables, dark mode styling
 │   └── js/app.js               # Frontend controller, Plotly charts, API client

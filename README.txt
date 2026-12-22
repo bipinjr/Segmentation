@@ -15,7 +15,7 @@ a missing CustomerID, zero quantity, quantity above MAX_QTY=300, UnitPrice above
 MAX_PRICE=50, and one duplicate row. These should be filtered by the current clean() function.
 
 Suggested first run:
-python segmentation.py --input data/online_retail_demo_clean.csv --no-show
+python segmentation.py --input online_retail_demo_clean.csv --no-show
 
-If you copy a file into the project's data folder, adjust the path as needed.
+The demo files sit in the project root. If you move one into the data folder, add data/ to the path.
 This is synthetic demo data, not real customer information or actual company revenue.
