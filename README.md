@@ -114,7 +114,7 @@ python -m pytest tests/
 ## 📁 Project Structure
 
 ```
-customer_segmentation_project/
+Segmentation/
 ├── app.py                      # Flask backend REST API & server routes
 ├── ml_pipeline.py              # Modularized ML pipeline (RFM, Scaling, K-Means, Scoring)
 ├── segmentation.py             # CLI runner with Matplotlib & Seaborn plots
@@ -132,10 +132,11 @@ customer_segmentation_project/
 │   ├── test_pipeline.py        # Unit tests for ML & data processing
 │   └── test_api.py             # Integration tests for Flask endpoints
 ├── data/
-│   └── online_retail_sample.csv# Default retail transaction dataset
-├── outputs/
+│   └── online_retail_sample.csv  # Default retail transaction dataset
+├── outputs/                    # Created on the first run, not in the repo (.gitignore)
 │   ├── customer_segments.csv   # Segmented customer output file
 │   └── *.png                   # CLI-generated analytical chart figures
 ├── PROJECT_DETAILS.md          # Comprehensive technical report & viva preparation
+├── README.txt                  # Plain-text quick start for the demo datasets
 └── README.md                   # This documentation guide
 ```
